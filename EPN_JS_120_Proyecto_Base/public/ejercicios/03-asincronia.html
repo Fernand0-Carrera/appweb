@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ejercicio 3 · Promesas y Event Loop · EPN</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/js/03-asincronia.js"></script>
+  </head>
+  <body>
+    <header>
+      <p>EPN · Aplicaciones Web · JavaScript avanzado</p>
+      <h1>Ejercicio 3 · Promesas y Event Loop</h1>
+      <p>Objetivo: predecir y observar la planificación de tareas.</p>
+    </header>
+    <main>
+      <a class="volver" href="/">← Volver al índice</a>
+      <section class="panel">
+        <p>
+          <strong>Pregunta:</strong> ¿qué se ejecuta antes: código síncrono,
+          microtareas o temporizadores?
+        </p>
+        <button id="ejecutar">Ejecutar demostración</button>
+        <pre id="salida" aria-live="polite">
+Completa los TODO en public/js/03-asincronia.js</pre
+        >
+        <p class="nota">
+          Orden esperado al completar: 1. Inicio → 2. Fin síncrono → 3. Promesa
+          → 4. Microtarea → 5. Temporizador → 6. await.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

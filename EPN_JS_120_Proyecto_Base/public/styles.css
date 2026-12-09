@@ -1,0 +1,22 @@
+:root { --azul:#102b4f;--rojo:#af233b;--fondo:#f3f6fb;--linea:#d8e3ef;--texto:#193250;--exito:#15694f; }
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.55}
+header{background:var(--azul);border-bottom:5px solid var(--rojo);color:white;padding:1.5rem max(1.2rem,calc((100vw - 1000px)/2))}
+header p{margin:.2rem 0;color:#d9e4f0}header h1{margin:.25rem 0;font-size:clamp(1.5rem,4vw,2rem)}
+main{max-width:1000px;margin:1.8rem auto;padding:0 1.2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.tarjeta,.panel{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:1.2rem;box-shadow:0 5px 20px #102b4f09}
+.tarjeta h2,.panel h2{margin-top:0}a{color:#155da4}a.boton,button{border:0;border-radius:8px;background:var(--azul);color:white;padding:.7rem 1rem;cursor:pointer;font:inherit;text-decoration:none;display:inline-block}
+a.boton:hover,button:hover{background:#245481}button:disabled{opacity:.55;cursor:not-allowed}
+.acciones{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.secundario{background:#e5edf7;color:#102b4f}
+label{display:block;font-weight:600;margin:.7rem 0 .3rem}input,select{padding:.7rem;border:1px solid #8ea4b9;border-radius:8px;font:inherit;max-width:100%;width:100%}
+pre,.consola{background:#0e2137;color:#e2edf8;border-radius:10px;padding:1rem;min-height:100px;overflow:auto;white-space:pre-wrap}
+.mensaje{min-height:1.6rem}.error{color:#a01b34}.exito{color:var(--exito)}
+ul.tareas{list-style:none;padding:0}.tareas li{display:flex;gap:.8rem;align-items:center;justify-content:space-between;border:1px solid var(--linea);border-radius:9px;padding:.7rem;margin:.5rem 0;background:white}
+.tareas .completada{color:#758498;text-decoration:line-through}
+.nota{background:#edf4ff;border-left:4px solid #4075bc;padding:1rem;border-radius:6px}
+.zona-externa{padding:1.1rem;background:#dce8fb;border:2px solid #5a8dbd;border-radius:10px}
+.zona-interna{padding:1.1rem;background:#d7f0df;border:2px solid #59a878;border-radius:10px;margin-top:1rem}
+.zona-interna button{margin-top:.8rem}
+.small{font-size:.9rem;color:#51677e}.volver{display:inline-block;margin-bottom:1rem}
+@media(max-width:560px){header{padding:1.2rem}main{padding:0 1rem}.tareas li{align-items:flex-start;flex-direction:column}}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ejercicio 4 · Fetch y HTTP · EPN</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/js/04-fetch.js"></script>
+  </head>
+  <body>
+    <header>
+      <p>EPN · Aplicaciones Web · JavaScript avanzado</p>
+      <h1>Ejercicio 4 · Fetch y HTTP</h1>
+      <p>Objetivo: consultar JSON y manejar respuestas no exitosas.</p>
+    </header>
+    <main>
+      <a class="volver" href="/">← Volver al índice</a>
+      <section class="panel">
+        <p>
+          La API ya ofrece <code>GET /api/tareas</code> y
+          <code>GET /api/error</code>.
+        </p>
+        <label
+          ><input type="checkbox" id="forzarError" style="width: auto" /> Forzar
+          respuesta HTTP 503</label
+        >
+        <div class="acciones">
+          <button id="cargar">Solicitar tareas</button>
+        </div>
+        <p id="estado" class="mensaje" role="status"></p>
+        <ul id="tareas" class="tareas"></ul>
+        <p class="small">
+          Abre DevTools → Network para revisar método, estado y cuerpo JSON.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

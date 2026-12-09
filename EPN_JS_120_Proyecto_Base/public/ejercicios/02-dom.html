@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ejercicio 2 · DOM y delegación · EPN</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/js/02-dom.js"></script>
+  </head>
+  <body>
+    <header>
+      <p>EPN · Aplicaciones Web · JavaScript avanzado</p>
+      <h1>Ejercicio 2 · DOM y delegación</h1>
+      <p>Objetivo: crear, completar y eliminar elementos desde JS.</p>
+    </header>
+    <main>
+      <a class="volver" href="/">← Volver al índice</a>
+      <section class="panel">
+        <form id="formulario" novalidate>
+          <label for="titulo">Nombre de la tarea (3–60 caracteres)</label
+          ><input
+            id="titulo"
+            name="titulo"
+            maxlength="60"
+            placeholder="Ej.: Revisar Promesas"
+            required
+          /><button type="submit" style="margin-top: 1rem">Agregar</button>
+        </form>
+        <p id="mensaje" class="mensaje" role="status"></p>
+        <p id="contador">0 tareas</p>
+        <ul id="lista" class="tareas"></ul>
+      </section>
+    </main>
+  </body>
+</html>

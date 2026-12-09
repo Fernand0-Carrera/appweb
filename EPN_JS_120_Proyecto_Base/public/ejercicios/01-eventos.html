@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ejercicio 1 · Eventos y propagación · EPN</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/js/01-eventos.js"></script>
+  </head>
+  <body>
+    <header>
+      <p>EPN · Aplicaciones Web · JavaScript avanzado</p>
+      <h1>Ejercicio 1 · Eventos y propagación</h1>
+      <p>Objetivo: diferenciar captura, objetivo y burbuja.</p>
+    </header>
+    <main>
+      <a class="volver" href="/">← Volver al índice</a>
+      <section class="panel">
+        <p>Haz clic en el botón y observa el orden de los listeners.</p>
+        <div id="externo" class="zona-externa">
+          PADRE (externo)
+          <div id="interno" class="zona-interna">
+            HIJO (interno)<button id="disparador">¡Clic aquí!</button>
+          </div>
+        </div>
+        <label
+          ><input style="width: auto" type="checkbox" id="detener" /> Detener la
+          propagación en el botón</label
+        >
+        <button id="limpiar" class="secundario">Limpiar registro</button>
+        <h2>Consola de eventos</h2>
+        <pre id="registro" aria-live="polite">
+Completa los TODO en public/js/01-eventos.js</pre
+        >
+      </section>
+    </main>
+  </body>
+</html>

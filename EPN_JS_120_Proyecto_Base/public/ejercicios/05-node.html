@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ejercicio 5 · Node.js y EventEmitter · EPN</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/js/05-node.js"></script>
+  </head>
+  <body>
+    <header>
+      <p>EPN · Aplicaciones Web · JavaScript avanzado</p>
+      <h1>Ejercicio 5 · Node.js y EventEmitter</h1>
+      <p>Objetivo: programar un endpoint POST y publicar un evento.</p>
+    </header>
+    <main>
+      <a class="volver" href="/">← Volver al índice</a>
+      <section class="panel">
+        <p>
+          La interfaz <strong>ya envía el POST</strong>; tu tarea es implementar
+          su respuesta en <code>server/api.js</code>.
+        </p>
+        <form id="formulario" novalidate>
+          <label for="actividad">Actividad académica (4–80 caracteres)</label
+          ><input
+            id="actividad"
+            maxlength="80"
+            placeholder="Ej.: Entregar práctica de DOM"
+          /><button type="submit" style="margin-top: 1rem">
+            Registrar en Node.js
+          </button>
+        </form>
+        <p id="resultado" class="mensaje" role="status"></p>
+        <pre id="json"></pre>
+        <p class="small">
+          Después del cambio, observa en la terminal el evento
+          <code>registro:creado</code>.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
